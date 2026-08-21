@@ -18,28 +18,7 @@ Please note we have a code of conduct, please follow it in all your interactions
    A passing CI test is required aswell.
    
   
-## Additional Repository Notes
-
-### [tosdr/CrispCMS](https://github.com/tosdr/CrispCMS)
-
-Changes to the API must be incremented with the [API_VERSION](https://github.com/tosdr/CrispCMS/blob/31c33a8825efa654d316e550f712ac7e0d6f33df/pixelcatproductions/crisp.php#L32) constant. We use semantic versioning, with each PUSH you **must** increment the version number depending on the changes you made.
-
-Patch / Bug Fix (**Patch Change**) = Increment last segment by one e.g. **1.0.0** -> **1.0.1**
-
-New Feature (**Minor Change**) = Increment middle segment by one e.g. **1.0.0** -> **1.1.0** OR **1.4.23** -> **1.5.0**
-
-Backwards incompatible Changes (**Major Change**) = Increment first segment by one  e.g. **1.0.0** -> **2.0.0** OR **1.2.12** -> **2.0.0**
-   
-   
 ## Deployment Process
-
-### [tosdr/CrispCMS](https://github.com/tosdr/CrispCMS)
-
-When your contribution gets accepted and merged into master it is not immediately visible on tosdr.org.
-
-We deploy from the master branch on a weekly basis, meaning somewhere during midnight on Saturday/Sunday
-our [CI](https://ci.tosdr.org/tosdr/CrispCMS) automatically deploys changes from the latest approved and passed commit.
-
 
 ### [tosdr/browser-extensions](https://github.com/tosdr/browser-extensions)
 
